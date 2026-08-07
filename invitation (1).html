@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎉우리는 하나다 상반기 결산🎉</title>
+
+<!-- 카톡 미리보기용 OG 태그 -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="🎉 우리는 하나다 상반기 결산 (생일 축하겸) 🎉">
+<meta property="og:description" content="📅 26/8/22 · 🕐 대충 해 떠있을 때 · 📍 역곡 근처 어딘가 or 2차 선아 집. 아젠다 귀빈 필참! 안 오면 주식 상패 당함 ㅅㄱ">
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Gaegu:wght@400;700&family=Jua&display=swap');
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  body {
+    margin: 0;
+    font-family: 'Gaegu', 'Nanum Myeongjo', serif;
+    background-color: #ffe600;
+    background-image:
+      repeating-linear-gradient(45deg, rgba(255,0,150,.15) 0 20px, transparent 20px 40px),
+      repeating-linear-gradient(-45deg, rgba(0,180,255,.15) 0 20px, transparent 20px 40px);
+    color: #111;
+    text-align: center;
+    padding: 14px 10px 60px;
+    overflow-x: hidden;
+  }
+
+  .paper {
+    max-width: 480px;
+    margin: 0 auto;
+    background: #fffdf3;
+    border: 5px dashed #ff2d95;
+    border-radius: 6px;
+    box-shadow: 8px 8px 0 #00000030, 0 0 0 6px #00c2ff inset;
+    padding: 18px 16px 30px;
+    position: relative;
+  }
+
+  .wordart {
+    font-family: 'Jua', sans-serif;
+    font-size: 34px;
+    line-height: 1.15;
+    font-weight: 800;
+    margin: 6px 0 2px;
+    background: linear-gradient(90deg,#ff0000,#ff8a00,#ffe600,#33cc33,#00a2ff,#8a2be2,#ff00aa);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-stroke: 1.5px #222;
+    text-shadow: 3px 3px 0 rgba(0,0,0,.15);
+    transform: rotate(-2deg);
+  }
+  .sub {
+    font-family: 'Jua', sans-serif;
+    display: inline-block;
+    background: #ff2d95;
+    color: #fff;
+    padding: 3px 12px;
+    border-radius: 20px;
+    transform: rotate(1.5deg);
+    font-size: 15px;
+    box-shadow: 2px 2px 0 #000;
+    margin-bottom: 8px;
+  }
+
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  .cake { width: 120px; height: auto; display:block; margin: 4px auto 2px; transform: rotate(-3deg); }
+
+  .info {
+    background: #eaffff;
+    border: 3px solid #00c2ff;
+    border-radius: 10px;
+    padding: 10px 12px;
+    margin: 12px 4px;
+    font-size: 19px;
+    font-weight: 700;
+    text-align: left;
+    box-shadow: 4px 4px 0 #00c2ff55;
+    transform: rotate(.5deg);
+  }
+  .info div { margin: 3px 0; }
+  .info b { color: #d6006e; }
+
+  .menu-head {
+    font-family: 'Nanum Myeongjo', serif;
+    font-weight: 800;
+    font-size: 22px;
+    margin: 24px 0 2px;
+    letter-spacing: 4px;
+  }
+  .menu-head small { display:block; font-family:'Gaegu'; letter-spacing:0; font-size:13px; color:#888; font-weight:700; }
+  .rule { border: none; border-top: 3px double #333; margin: 8px 20px 10px; }
+  .houserule {
+    font-family:'Gaegu';
+    font-weight:700;
+    font-size:13px;
+    color:#7a0038;
+    background:#ffe0f0;
+    border-left:6px solid #ff2d95;
+    border-radius:4px;
+    text-align:left;
+    padding:8px 10px;
+    margin:0 4px 12px;
+    transform:rotate(-.5deg);
+    line-height:1.4;
+  }
+  .houserule b { color:#d6006e; }
+
+  /* 코스: 2줄로 압축 */
+  .course {
+    text-align: left;
+    padding: 6px 8px;
+    margin: 0 4px;
+    border-bottom: 2px dotted #ccc;
+  }
+  .course:last-of-type { border-bottom: none; }
+  .course .row1 {
+    display:flex;
+    align-items:center;
+    gap:7px;
+    flex-wrap:wrap;
+  }
+  .course .who {
+    display:inline-block;
+    background:#ffe600;
+    padding: 0 8px;
+    border: 2px solid #111;
+    border-radius: 4px;
+    transform: rotate(-2deg);
+    font-family:'Jua';
+    font-size: 16px;
+  }
+  .course .ctype {
+    font-family:'Jua';
+    font-size: 11px;
+    color:#fff;
+    background:#ff2d95;
+    padding: 1px 7px;
+    border-radius: 10px;
+  }
+  .course .role { font-size: 12px; color:#0088aa; font-weight:700; }
+  .course .talk {
+    font-size: 19px;
+    font-weight: 700;
+    color:#d6006e;
+    margin-top: 1px;
+  }
+  .course .talk::before { content:"🍽 "; font-size:15px; }
+
+  .footer {
+    margin-top: 20px;
+    font-family:'Jua';
+    font-size: 16px;
+    color:#111;
+  }
+  .must {
+    display:inline-block;
+    background:#ff1744;
+    color:#fff;
+    font-family:'Jua';
+    padding: 4px 14px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 0 #000;
+    transform: rotate(-1deg);
+    font-size: 16px;
+  }
+  .footer .big {
+    display:inline-block;
+    font-size: 21px;
+    background:#33cc33;
+    color:#fff;
+    padding: 6px 16px;
+    border-radius: 30px;
+    box-shadow: 3px 3px 0 #000;
+    transform: rotate(-1.5deg);
+    margin-top: 10px;
+  }
+  .stickers { font-size: 26px; margin-top: 10px; letter-spacing: 4px; }
+  .penalty {
+    font-family:'Gaegu';
+    font-weight:700;
+    font-size: 13px;
+    color:#333;
+    background:#fff3b0;
+    border: 2px dashed #d6006e;
+    border-radius: 8px;
+    padding: 8px 10px;
+    margin: 16px 6px 0;
+    transform: rotate(.5deg);
+  }
+  .tiny { font-size: 11px; color:#999; margin-top:14px; font-family:'Gaegu'; }
+  .doodle-row { display:flex; justify-content:center; gap:6px; margin: 8px 0 2px; }
+</style>
+</head>
+<body>
+  <div class="paper">
+
+    <div class="sub blink">👑 VIP 극비 초대장 👑</div>
+    <div class="wordart">우리는 하나다<br>상반기 결산</div>
+    <div class="sub">🎂 생일 축하겸 🎂</div>
+
+    <svg class="cake" viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg">
+      <line x1="70" y1="30" x2="70" y2="55" stroke="#333" stroke-width="4"/>
+      <line x1="100" y1="22" x2="100" y2="55" stroke="#333" stroke-width="4"/>
+      <line x1="130" y1="30" x2="130" y2="55" stroke="#333" stroke-width="4"/>
+      <path d="M70 30 q-6 -10 0 -14 q6 4 0 14" fill="#ff8a00"/>
+      <path d="M100 22 q-6 -10 0 -14 q6 4 0 14" fill="#ff2d00"/>
+      <path d="M130 30 q-6 -10 0 -14 q6 4 0 14" fill="#ff8a00"/>
+      <path d="M40 58 L162 55 L158 120 L44 122 Z" fill="#ffd1e8" stroke="#333" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M40 58 q60 22 122 -3" fill="none" stroke="#d6006e" stroke-width="4"/>
+      <path d="M55 62 v18 M85 63 v26 M118 62 v16 M145 61 v22" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <ellipse cx="101" cy="126" rx="82" ry="10" fill="none" stroke="#00c2ff" stroke-width="4"/>
+      <text x="101" y="105" font-size="20" text-anchor="middle" fill="#d6006e" font-family="Jua">HBD</text>
+    </svg>
+
+    <div class="info">
+      <div>📅 <b>언제</b> : 2026. 8. 22 (금)</div>
+      <div>🕐 <b>시간</b> : 대충 해 떠있을 때</div>
+      <div>📍 <b>장소</b> : 역곡 근처 어딘가<br><span style="padding-left:26px;">or 2차 🏠 선아 집</span></div>
+    </div>
+
+    <div class="menu-head">🍾 오늘의 풀코스 🍾<small>~ COURSE OF THE DAY ~</small></div>
+    <hr class="rule">
+
+    <div class="houserule">👋 <b>하우스 룰</b> : 발표가 아젠다에 안 맞거나 도파민 불충족 시 → 발표자는 좌중에게 <b>뺨 한 대씩</b> 상납 (거부권 없음 ㅅㄱ)</div>
+
+    <div class="course">
+      <div class="row1"><span class="who">짝민</span><span class="ctype">에피타이저</span><span class="role">오프닝·축사</span></div>
+      <div class="talk">여성과 티니핑 영화썰</div>
+    </div>
+    <div class="course">
+      <div class="row1"><span class="who">유녜</span><span class="ctype">스프</span><span class="role">건배사</span></div>
+      <div class="talk">꽁냥꽁냥의 정석</div>
+    </div>
+    <div class="course">
+      <div class="row1"><span class="who">태성</span><span class="ctype">사이드</span><span class="role">풍미 담당</span></div>
+      <div class="talk">제주도 여행썰</div>
+    </div>
+    <div class="course">
+      <div class="row1"><span class="who">광수</span><span class="ctype">생선</span></div>
+      <div class="talk">종교란 무엇인가</div>
+    </div>
+    <div class="course">
+      <div class="row1"><span class="who">큰민</span><span class="ctype">메인 1부</span></div>
+      <div class="talk">만남이란</div>
+    </div>
+    <div class="course">
+      <div class="row1"><span class="who">큰민</span><span class="ctype">메인 2부</span></div>
+      <div class="talk">이별이란</div>
+    </div>
+    <div class="course">
+      <div class="row1"><span class="who">서나</span><span class="ctype">디저트</span><span class="role">귀빈 감사인사</span></div>
+      <div class="talk">하.. ㅅㅂ 내 퇴직금..</div>
+    </div>
+
+    <div class="doodle-row">
+      <svg width="60" height="60" viewBox="0 0 100 100">
+        <path d="M50 88 C10 55 12 20 35 22 C46 23 50 36 50 36 C50 36 54 23 65 22 C88 20 90 55 50 88 Z" fill="#ff6ec7" stroke="#222" stroke-width="4"/>
+        <circle cx="40" cy="45" r="4" fill="#222"/>
+        <circle cx="60" cy="45" r="4" fill="#222"/>
+        <path d="M42 58 q8 8 16 0" stroke="#222" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <circle cx="33" cy="54" r="4" fill="#ff2d95" opacity=".6"/>
+        <circle cx="67" cy="54" r="4" fill="#ff2d95" opacity=".6"/>
+      </svg>
+      <svg width="60" height="60" viewBox="0 0 100 100">
+        <ellipse cx="50" cy="55" rx="34" ry="30" fill="#8affc1" stroke="#222" stroke-width="4"/>
+        <path d="M30 30 l-6 -16 l14 10 Z" fill="#8affc1" stroke="#222" stroke-width="3"/>
+        <path d="M70 30 l6 -16 l-14 10 Z" fill="#8affc1" stroke="#222" stroke-width="3"/>
+        <circle cx="40" cy="52" r="4" fill="#222"/>
+        <circle cx="60" cy="52" r="4" fill="#222"/>
+        <path d="M40 66 q10 6 20 0" stroke="#222" stroke-width="3" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <div class="footer">
+      <span class="must blink">🚨 아젠다에 이름 있는 귀빈은 필! 참! 🚨</span>
+      <br>
+      <span class="big">안 오면 주식 상패 당함 ㅅㄱ</span>
+      <div class="stickers">🎉🍻🎂🎈🍾</div>
+    </div>
+
+    <div class="penalty">
+      ⚠️ 무단 결석 시 벌칙 ⚠️<br>
+      벌금 협의 예정 + 단톡방 프사 한 달간<br>
+      <b>「저는 의리가 1도 없는 사람입니다」</b> 짤로 강제 교체 ㅋ
+    </div>
+
+    <div class="tiny">주최 : 우리는 하나다 운영위원회(자칭) · 벌칙은 소급 적용될 수도 있음 ㅅㄱ</div>
+  </div>
+</body>
+</html>
